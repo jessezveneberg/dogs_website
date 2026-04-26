@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Німецька вівчарка</title>
+  <!-- ground -->
+  <ellipse cx="200" cy="295" rx="130" ry="18" fill="#c8a86a" opacity="0.35"/>
+  <!-- tail -->
+  <path d="M280 210 Q320 180 330 150 Q335 135 325 130" stroke="#3a2210" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M280 210 Q320 180 330 150 Q335 135 325 130" stroke="#7a5528" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- body -->
+  <ellipse cx="210" cy="215" rx="90" ry="55" fill="#7a5528"/>
+  <ellipse cx="210" cy="215" rx="90" ry="55" fill="none" stroke="#3a2210" stroke-width="1.5"/>
+  <!-- belly lighter -->
+  <ellipse cx="195" cy="235" rx="55" ry="30" fill="#c8a050"/>
+  <!-- back saddle black -->
+  <path d="M140 180 Q180 155 260 165 Q280 170 285 185 Q260 170 210 175 Q170 178 150 195 Z" fill="#1a1008"/>
+  <!-- neck -->
+  <path d="M140 195 Q125 175 120 160 Q118 145 130 140 Q145 135 155 145 Q162 155 155 170 Z" fill="#7a5528"/>
+  <path d="M140 195 Q125 175 120 160 Q118 145 130 140 Q145 135 155 145 Q162 155 155 170 Z" fill="none" stroke="#3a2210" stroke-width="1"/>
+  <!-- neck front lighter -->
+  <path d="M130 160 Q128 150 138 145 Q148 142 152 150 Q150 162 142 168 Z" fill="#c8a050"/>
+  <!-- head -->
+  <ellipse cx="108" cy="145" rx="40" ry="32" fill="#7a5528"/>
+  <!-- head top dark -->
+  <path d="M75 130 Q95 110 135 118 Q140 125 138 135 Q120 120 88 128 Z" fill="#3a2210"/>
+  <!-- ear left -->
+  <path d="M88 118 Q80 90 92 82 Q102 76 108 95 Q105 108 96 118 Z" fill="#3a2210"/>
+  <!-- ear right -->
+  <path d="M108 112 Q112 85 124 80 Q134 76 132 98 Q126 110 116 115 Z" fill="#3a2210"/>
+  <!-- muzzle -->
+  <path d="M72 148 Q65 155 68 165 Q75 175 90 172 Q102 168 105 155 Q105 142 95 138 Z" fill="#c8a050"/>
+  <path d="M72 148 Q65 155 68 165 Q75 175 90 172 Q102 168 105 155 Q105 142 95 138 Z" fill="none" stroke="#3a2210" stroke-width="1"/>
+  <!-- nose -->
+  <ellipse cx="72" cy="162" rx="9" ry="6" fill="#1a1008"/>
+  <!-- nostril -->
+  <path d="M67 162 Q70 165 75 162" stroke="#444" stroke-width="1" fill="none"/>
+  <!-- eye -->
+  <ellipse cx="100" cy="140" rx="7" ry="6" fill="#1a1008"/>
+  <circle cx="102" cy="138" r="2" fill="white" opacity="0.7"/>
+  <!-- mouth -->
+  <path d="M78 170 Q83 174 90 172" stroke="#3a2210" stroke-width="1.5" fill="none"/>
+  <!-- tongue -->
+  <path d="M84 172 Q84 180 88 183 Q92 184 92 178 Q91 173 88 172 Z" fill="#e05060"/>
+  <!-- front legs -->
+  <rect x="155" y="255" width="18" height="38" rx="9" fill="#7a5528"/>
+  <rect x="175" y="255" width="18" height="38" rx="9" fill="#7a5528"/>
+  <!-- leg stripes dark -->
+  <rect x="155" y="255" width="18" height="10" rx="5" fill="#3a2210"/>
+  <rect x="175" y="255" width="18" height="10" rx="5" fill="#3a2210"/>
+  <!-- back legs -->
+  <rect x="240" y="250" width="18" height="43" rx="9" fill="#7a5528"/>
+  <rect x="260" y="250" width="18" height="43" rx="9" fill="#7a5528"/>
+  <rect x="240" y="250" width="18" height="10" rx="5" fill="#3a2210"/>
+  <rect x="260" y="250" width="18" height="10" rx="5" fill="#3a2210"/>
+  <!-- paws -->
+  <ellipse cx="164" cy="293" rx="11" ry="5" fill="#3a2210"/>
+  <ellipse cx="184" cy="293" rx="11" ry="5" fill="#3a2210"/>
+  <ellipse cx="249" cy="293" rx="11" ry="5" fill="#3a2210"/>
+  <ellipse cx="269" cy="293" rx="11" ry="5" fill="#3a2210"/>
+</svg>

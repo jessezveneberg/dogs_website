@@ -1,0 +1,59 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Ши-тцу</title>
+  <ellipse cx="200" cy="298" rx="95" ry="14" fill="#8a7a6a" opacity="0.3"/>
+  <!-- fluffy body - mostly fur -->
+  <ellipse cx="196" cy="218" rx="82" ry="62" fill="#e8dcc8"/>
+  <!-- inner body -->
+  <ellipse cx="196" cy="215" rx="65" ry="50" fill="#f5f0e0"/>
+  <!-- fur wisps around body -->
+  <path d="M118 200 Q108 192 112 180 Q120 175 125 185 Q122 194 118 200 Z" fill="#e8dcc8"/>
+  <path d="M112 225 Q100 220 103 208 Q112 203 118 213 Q116 220 112 225 Z" fill="#e8dcc8"/>
+  <path d="M278 198 Q288 190 285 178 Q276 174 271 184 Q273 193 278 198 Z" fill="#e8dcc8"/>
+  <path d="M280 225 Q292 220 290 208 Q280 204 275 214 Q276 221 280 225 Z" fill="#e8dcc8"/>
+  <!-- tail over back fluffy -->
+  <path d="M256 198 Q270 175 266 155 Q262 140 252 142 Q246 145 248 158 Q252 172 248 188" stroke="#e8dcc8" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M256 198 Q270 175 266 155 Q262 140 252 142 Q246 145 248 158 Q252 172 248 188" stroke="#f5f0e0" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- top knot bow -->
+  <circle cx="158" cy="128" r="18" fill="#e8dcc8"/>
+  <circle cx="158" cy="128" r="13" fill="#f5f0e0"/>
+  <!-- bow red -->
+  <path d="M148 126 Q152 120 158 124 Q164 120 168 126 Q164 132 158 128 Q152 132 148 126 Z" fill="#d03040"/>
+  <circle cx="158" cy="127" r="4" fill="#b02030"/>
+  <!-- head flat-faced round -->
+  <circle cx="158" cy="162" r="44" fill="#e8dcc8"/>
+  <!-- fur around head -->
+  <circle cx="158" cy="162" r="52" fill="none" stroke="#d8c8a8" stroke-width="8" opacity="0.5"/>
+  <!-- face slightly darker -->
+  <ellipse cx="158" cy="166" rx="28" ry="26" fill="#c8b898"/>
+  <!-- flat muzzle -->
+  <ellipse cx="158" cy="176" rx="22" ry="14" fill="#b8a888"/>
+  <!-- nose flat wide -->
+  <ellipse cx="158" cy="171" rx="10" ry="6" fill="#1a1008"/>
+  <!-- nostrils -->
+  <circle cx="153" cy="172" r="3" fill="#2a1808"/>
+  <circle cx="163" cy="172" r="3" fill="#2a1808"/>
+  <!-- big eyes -->
+  <circle cx="143" cy="160" r="11" fill="#1a0e00"/>
+  <circle cx="173" cy="160" r="11" fill="#1a0e00"/>
+  <circle cx="143" cy="160" r="8" fill="#2a1800"/>
+  <circle cx="173" cy="160" r="8" fill="#2a1800"/>
+  <circle cx="146" cy="156" r="4" fill="white" opacity="0.75"/>
+  <circle cx="176" cy="156" r="4" fill="white" opacity="0.75"/>
+  <!-- whisker dots -->
+  <circle cx="146" cy="178" r="1.5" fill="#8a7a6a" opacity="0.5"/>
+  <circle cx="152" cy="182" r="1.5" fill="#8a7a6a" opacity="0.5"/>
+  <circle cx="165" cy="178" r="1.5" fill="#8a7a6a" opacity="0.5"/>
+  <circle cx="170" cy="182" r="1.5" fill="#8a7a6a" opacity="0.5"/>
+  <!-- tiny mouth -->
+  <path d="M150 185 Q158 190 166 185" stroke="#8a7a6a" stroke-width="1.5" fill="none"/>
+  <!-- long fur ears hidden in fur -->
+  <!-- tiny legs barely visible under fur -->
+  <rect x="158" y="268" width="14" height="30" rx="7" fill="#e8dcc8"/>
+  <rect x="175" y="268" width="14" height="30" rx="7" fill="#e8dcc8"/>
+  <ellipse cx="165" cy="298" rx="9" ry="4" fill="#c8b898"/>
+  <ellipse cx="182" cy="298" rx="9" ry="4" fill="#c8b898"/>
+  <rect x="210" y="265" width="14" height="33" rx="7" fill="#e8dcc8"/>
+  <rect x="227" y="265" width="14" height="33" rx="7" fill="#e8dcc8"/>
+  <ellipse cx="217" cy="298" rx="9" ry="4" fill="#c8b898"/>
+  <ellipse cx="234" cy="298" rx="9" ry="4" fill="#c8b898"/>
+</svg>

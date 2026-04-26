@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Чихуахуа</title>
+  <ellipse cx="200" cy="298" rx="90" ry="13" fill="#8a7a6a" opacity="0.3"/>
+  <!-- tail thin curled -->
+  <path d="M240 210 Q262 192 270 175 Q274 162 264 158 Q254 155 252 168 Q254 180 248 186" stroke="#d4920e" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- body tiny -->
+  <ellipse cx="195" cy="218" rx="62" ry="44" fill="#d4920e"/>
+  <!-- belly light -->
+  <ellipse cx="185" cy="236" rx="36" ry="24" fill="#f0c870"/>
+  <!-- neck tiny -->
+  <path d="M153 208 Q140 192 138 178 Q137 164 148 162 Q160 159 165 168 Q170 178 163 194 Z" fill="#d4920e"/>
+  <!-- head apple-dome big -->
+  <ellipse cx="138" cy="162" rx="42" ry="38" fill="#d4920e"/>
+  <!-- big ears bat-like -->
+  <path d="M102 148 Q88 118 98 98 Q108 80 122 90 Q130 100 122 120 Q116 138 108 150 Z" fill="#d4920e" stroke="#b87008" stroke-width="1"/>
+  <!-- ear inner -->
+  <path d="M106 145 Q96 122 104 105 Q110 92 120 100 Q125 110 118 128 Q113 140 108 147 Z" fill="#f0c870" opacity="0.6"/>
+  <path d="M158 142 Q165 112 156 94 Q148 78 136 88 Q128 98 136 118 Q142 136 152 145 Z" fill="#d4920e" stroke="#b87008" stroke-width="1"/>
+  <path d="M154 140 Q160 115 153 100 Q146 86 138 94 Q132 103 140 120 Q145 134 150 142 Z" fill="#f0c870" opacity="0.6"/>
+  <!-- muzzle tiny pointed -->
+  <path d="M104 170 Q98 178 100 188 Q106 196 120 194 Q132 192 135 180 Q136 165 124 160 Z" fill="#f0c870"/>
+  <path d="M104 170 Q98 178 100 188 Q106 196 120 194 Q132 192 135 180 Q136 165 124 160 Z" fill="none" stroke="#b87008" stroke-width="1"/>
+  <!-- tiny nose -->
+  <ellipse cx="103" cy="180" rx="6" ry="4" fill="#1a1008"/>
+  <!-- big eyes -->
+  <ellipse cx="122" cy="158" rx="11" ry="10" fill="#1a0800"/>
+  <ellipse cx="148" cy="158" rx="11" ry="10" fill="#1a0800"/>
+  <!-- iris -->
+  <ellipse cx="122" cy="158" rx="8" ry="8" fill="#3a1800"/>
+  <ellipse cx="148" cy="158" rx="8" ry="8" fill="#3a1800"/>
+  <circle cx="125" cy="154" r="3.5" fill="white" opacity="0.75"/>
+  <circle cx="151" cy="154" r="3.5" fill="white" opacity="0.75"/>
+  <!-- tiny legs -->
+  <rect x="160" y="252" width="12" height="46" rx="6" fill="#d4920e"/>
+  <rect x="175" y="252" width="12" height="46" rx="6" fill="#d4920e"/>
+  <ellipse cx="166" cy="298" rx="8" ry="3" fill="#b87008"/>
+  <ellipse cx="181" cy="298" rx="8" ry="3" fill="#b87008"/>
+  <rect x="215" y="248" width="12" height="50" rx="6" fill="#d4920e"/>
+  <rect x="230" y="248" width="12" height="50" rx="6" fill="#d4920e"/>
+  <ellipse cx="221" cy="298" rx="8" ry="3" fill="#b87008"/>
+  <ellipse cx="236" cy="298" rx="8" ry="3" fill="#b87008"/>
+</svg>

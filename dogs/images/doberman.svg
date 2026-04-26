@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Доберман</title>
+  <ellipse cx="200" cy="298" rx="120" ry="14" fill="#8a7a6a" opacity="0.3"/>
+  <!-- tail slim -->
+  <path d="M285 195 Q310 175 318 155 Q322 140 315 135" stroke="#0a0a0a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- body sleek black -->
+  <ellipse cx="202" cy="210" rx="88" ry="55" fill="#111111"/>
+  <!-- tan chest -->
+  <ellipse cx="182" cy="235" rx="40" ry="30" fill="#c07030"/>
+  <!-- back dark -->
+  <path d="M125 180 Q200 158 285 172 Q290 190 275 205 Q200 188 130 200 Z" fill="#0a0a0a"/>
+  <!-- neck slim -->
+  <path d="M132 195 Q118 172 114 155 Q112 138 126 133 Q142 128 150 140 Q158 152 150 170 Z" fill="#111111"/>
+  <!-- tan throat -->
+  <path d="M128 168 Q126 157 134 150 Q143 145 148 153 Q146 163 138 170 Z" fill="#c07030"/>
+  <!-- head narrow elegant -->
+  <ellipse cx="105" cy="145" rx="36" ry="30" fill="#111111"/>
+  <!-- tan above eyes -->
+  <ellipse cx="93" cy="130" rx="7" ry="4" fill="#c07030"/>
+  <ellipse cx="115" cy="130" rx="7" ry="4" fill="#c07030"/>
+  <!-- tan cheeks -->
+  <ellipse cx="89" cy="150" rx="8" ry="6" fill="#c07030"/>
+  <ellipse cx="119" cy="150" rx="8" ry="6" fill="#c07030"/>
+  <!-- cropped ears pointed -->
+  <path d="M85 120 Q82 96 92 86 Q100 78 108 96 Q107 112 97 122 Z" fill="#111111" stroke="#333" stroke-width="1"/>
+  <path d="M115 116 Q120 92 130 84 Q138 78 136 100 Q130 112 120 118 Z" fill="#111111" stroke="#333" stroke-width="1"/>
+  <!-- muzzle long narrow -->
+  <path d="M70 150 Q62 160 65 173 Q72 183 88 181 Q102 178 106 162 Q108 145 96 140 Z" fill="#1e1008"/>
+  <!-- tan muzzle -->
+  <path d="M73 153 Q67 163 70 173 Q77 180 88 178 Q99 175 103 162 Q104 148 94 144 Z" fill="#c07030"/>
+  <!-- nose slim -->
+  <ellipse cx="68" cy="165" rx="8" ry="5" fill="#0a0a0a"/>
+  <!-- eyes almond -->
+  <ellipse cx="90" cy="142" rx="7" ry="5" fill="#1a0e00"/>
+  <ellipse cx="116" cy="142" rx="7" ry="5" fill="#1a0e00"/>
+  <circle cx="92" cy="140" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="118" cy="140" r="1.5" fill="white" opacity="0.6"/>
+  <!-- legs slim elegant -->
+  <rect x="150" y="256" width="15" height="42" rx="7" fill="#111111"/>
+  <rect x="170" y="256" width="15" height="42" rx="7" fill="#111111"/>
+  <!-- tan toes -->
+  <ellipse cx="157" cy="298" rx="10" ry="4" fill="#c07030"/>
+  <ellipse cx="177" cy="298" rx="10" ry="4" fill="#c07030"/>
+  <rect x="244" y="252" width="15" height="46" rx="7" fill="#111111"/>
+  <rect x="262" y="252" width="15" height="46" rx="7" fill="#111111"/>
+  <ellipse cx="251" cy="298" rx="10" ry="4" fill="#c07030"/>
+  <ellipse cx="269" cy="298" rx="10" ry="4" fill="#c07030"/>
+</svg>

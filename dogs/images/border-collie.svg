@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Бордер-колі</title>
+  <ellipse cx="200" cy="298" rx="128" ry="14" fill="#8a7a6a" opacity="0.3"/>
+  <!-- tail feathered -->
+  <path d="M278 202 Q308 176 316 152 Q320 134 310 128" stroke="#1a1008" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M278 202 Q308 176 316 152 Q320 134 310 128" stroke="#f5f0e8" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- body black/white -->
+  <ellipse cx="200" cy="212" rx="88" ry="54" fill="#1a1008"/>
+  <!-- white blaze/chest -->
+  <path d="M158 190 Q148 205 150 230 Q158 250 178 250 Q195 248 196 230 Q195 210 185 195 Z" fill="#f5f0e8"/>
+  <!-- back black -->
+  <path d="M124 180 Q200 158 282 172 Q287 192 272 207 Q200 188 128 200 Z" fill="#0a0a0a"/>
+  <!-- neck -->
+  <path d="M132 198 Q116 176 114 158 Q112 140 128 135 Q146 130 154 143 Q161 156 152 176 Z" fill="#1a1008"/>
+  <!-- white collar -->
+  <path d="M122 175 Q118 165 128 158 Q140 152 148 161 Q145 172 135 178 Z" fill="#f5f0e8"/>
+  <!-- head black/white -->
+  <ellipse cx="108" cy="146" rx="41" ry="32" fill="#1a1008"/>
+  <!-- white blaze on head -->
+  <path d="M100 120 Q108 110 116 120 Q112 134 108 146 Q104 134 100 120 Z" fill="#f5f0e8"/>
+  <!-- ears semi-erect -->
+  <path d="M82 128 Q76 104 88 94 Q98 86 106 100 Q105 118 96 130 Z" fill="#1a1008"/>
+  <!-- ear tip folded -->
+  <path d="M82 128 Q78 115 85 108 Q90 103 96 110 Q94 122 88 128 Z" fill="#1a1008" opacity="0.5"/>
+  <path d="M114 122 Q120 98 132 90 Q142 84 140 104 Q134 118 122 124 Z" fill="#1a1008"/>
+  <!-- muzzle narrow -->
+  <path d="M70 150 Q62 160 65 174 Q72 184 88 182 Q103 179 107 162 Q108 144 95 140 Z" fill="#f5f0e8"/>
+  <path d="M70 150 Q62 160 65 174 Q72 184 88 182 Q103 179 107 162 Q108 144 95 140 Z" fill="none" stroke="#1a1008" stroke-width="1"/>
+  <!-- nose -->
+  <ellipse cx="67" cy="163" rx="8" ry="5" fill="#1a1008"/>
+  <!-- eyes blue/brown bicolor -->
+  <ellipse cx="92" cy="144" rx="8" ry="7" fill="#1e4a8a"/>
+  <ellipse cx="116" cy="144" rx="8" ry="7" fill="#3a2000"/>
+  <circle cx="94" cy="142" r="2.5" fill="white" opacity="0.7"/>
+  <circle cx="118" cy="142" r="2.5" fill="white" opacity="0.7"/>
+  <!-- white tip on muzzle -->
+  <ellipse cx="85" cy="175" rx="14" ry="8" fill="#f5f0e8"/>
+  <!-- legs black/white -->
+  <rect x="150" y="255" width="17" height="43" rx="8" fill="#1a1008"/>
+  <rect x="170" y="255" width="17" height="43" rx="8" fill="#1a1008"/>
+  <!-- white socks -->
+  <rect x="150" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <rect x="170" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <ellipse cx="158" cy="298" rx="11" ry="4" fill="#ddd"/>
+  <ellipse cx="178" cy="298" rx="11" ry="4" fill="#ddd"/>
+  <rect x="242" y="252" width="17" height="46" rx="8" fill="#1a1008"/>
+  <rect x="262" y="252" width="17" height="46" rx="8" fill="#1a1008"/>
+  <rect x="242" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <rect x="262" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <ellipse cx="250" cy="298" rx="11" ry="4" fill="#ddd"/>
+  <ellipse cx="270" cy="298" rx="11" ry="4" fill="#ddd"/>
+</svg>

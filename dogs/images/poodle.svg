@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Пудель</title>
+  <ellipse cx="200" cy="298" rx="100" ry="14" fill="#8a7a6a" opacity="0.3"/>
+  <!-- tail with pompom -->
+  <line x1="262" y1="198" x2="286" y2="168" stroke="#2a2a2a" stroke-width="5"/>
+  <circle cx="290" cy="162" r="14" fill="#1a1a1a"/>
+  <circle cx="290" cy="162" r="10" fill="#3a3a3a"/>
+  <!-- body with shaved/pompom styling -->
+  <!-- main body shaved -->
+  <ellipse cx="196" cy="212" rx="75" ry="50" fill="#2a2a2a"/>
+  <!-- chest pompom area -->
+  <circle cx="172" cy="218" r="30" fill="#1a1a1a"/>
+  <circle cx="172" cy="218" r="24" fill="#3a3a3a"/>
+  <!-- hip puffs -->
+  <circle cx="248" cy="212" r="22" fill="#1a1a1a"/>
+  <circle cx="248" cy="212" r="16" fill="#3a3a3a"/>
+  <!-- back shaved strip -->
+  <ellipse cx="208" cy="200" rx="50" ry="18" fill="#2a2a2a"/>
+  <!-- neck slim -->
+  <rect x="150" y="178" width="24" height="38" rx="10" fill="#2a2a2a"/>
+  <!-- head -->
+  <circle cx="138" cy="162" r="32" fill="#2a2a2a"/>
+  <!-- head puff curly -->
+  <circle cx="138" cy="138" r="22" fill="#1a1a1a"/>
+  <circle cx="138" cy="138" r="16" fill="#3a3a3a"/>
+  <!-- extra top curl balls -->
+  <circle cx="125" cy="126" r="8" fill="#2a2a2a"/>
+  <circle cx="150" cy="124" r="9" fill="#2a2a2a"/>
+  <circle cx="138" cy="120" r="8" fill="#3a3a3a"/>
+  <!-- ears long hanging -->
+  <path d="M112 162 Q96 150 88 138 Q82 124 88 112 Q95 102 106 110 Q112 120 112 138 Q112 152 112 162 Z" fill="#1a1a1a"/>
+  <circle cx="96" cy="130" r="10" fill="#1a1a1a"/>
+  <path d="M162 158 Q176 148 182 136 Q186 122 178 112 Q170 104 160 112 Q155 122 158 140 Q160 152 162 158 Z" fill="#1a1a1a"/>
+  <circle cx="172" cy="130" r="10" fill="#1a1a1a"/>
+  <!-- muzzle narrow elegant -->
+  <path d="M106 168 Q100 177 103 186 Q110 194 124 192 Q136 190 138 178 Q140 162 128 158 Z" fill="#3a3a3a"/>
+  <!-- nose small -->
+  <ellipse cx="104" cy="178" rx="7" ry="5" fill="#0a0a0a"/>
+  <!-- eyes -->
+  <ellipse cx="124" cy="162" rx="7" ry="6" fill="#0a0a0a"/>
+  <ellipse cx="148" cy="162" rx="7" ry="6" fill="#0a0a0a"/>
+  <circle cx="126" cy="160" r="2" fill="white" opacity="0.7"/>
+  <circle cx="150" cy="160" r="2" fill="white" opacity="0.7"/>
+  <!-- legs with ankle pompoms -->
+  <rect x="150" y="252" width="14" height="28" rx="5" fill="#2a2a2a"/>
+  <circle cx="157" cy="284" r="10" fill="#1a1a1a"/>
+  <circle cx="157" cy="284" r="7" fill="#3a3a3a"/>
+  <rect x="170" y="252" width="14" height="28" rx="5" fill="#2a2a2a"/>
+  <circle cx="177" cy="284" r="10" fill="#1a1a1a"/>
+  <circle cx="177" cy="284" r="7" fill="#3a3a3a"/>
+  <rect x="236" y="248" width="14" height="28" rx="5" fill="#2a2a2a"/>
+  <circle cx="243" cy="280" r="10" fill="#1a1a1a"/>
+  <circle cx="243" cy="280" r="7" fill="#3a3a3a"/>
+  <rect x="256" y="248" width="14" height="28" rx="5" fill="#2a2a2a"/>
+  <circle cx="263" cy="280" r="10" fill="#1a1a1a"/>
+  <circle cx="263" cy="280" r="7" fill="#3a3a3a"/>
+</svg>

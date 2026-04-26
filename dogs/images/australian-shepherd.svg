@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Австралійська вівчарка</title>
+  <ellipse cx="200" cy="298" rx="128" ry="14" fill="#8a7a6a" opacity="0.3"/>
+  <!-- short tail (naturally bobbed) -->
+  <path d="M276 200 Q292 188 295 175 Q296 165 290 162" stroke="#4a3868" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- body merle blue pattern -->
+  <ellipse cx="200" cy="212" rx="88" ry="54" fill="#6a8ab4"/>
+  <!-- merle patches -->
+  <ellipse cx="220" cy="198" rx="30" ry="20" fill="#3a5884" opacity="0.6"/>
+  <ellipse cx="168" cy="224" rx="25" ry="18" fill="#3a5884" opacity="0.5"/>
+  <ellipse cx="240" cy="225" rx="18" ry="14" fill="#2a4868" opacity="0.4"/>
+  <!-- white chest -->
+  <path d="M158 192 Q148 207 150 232 Q158 252 178 251 Q196 249 196 232 Q194 212 184 196 Z" fill="#f5f0e8"/>
+  <!-- tan points -->
+  <ellipse cx="248" cy="228" rx="18" ry="12" fill="#c8820a" opacity="0.7"/>
+  <!-- neck -->
+  <path d="M132 200 Q116 178 114 160 Q112 142 128 137 Q146 132 154 145 Q161 158 152 178 Z" fill="#6a8ab4"/>
+  <!-- white collar -->
+  <path d="M122 177 Q118 167 128 160 Q140 154 148 163 Q145 174 135 180 Z" fill="#f5f0e8"/>
+  <!-- head merle -->
+  <ellipse cx="108" cy="146" rx="41" ry="32" fill="#6a8ab4"/>
+  <!-- merle head patches -->
+  <ellipse cx="118" cy="140" rx="16" ry="12" fill="#3a5884" opacity="0.6"/>
+  <ellipse cx="96" cy="150" rx="10" ry="8" fill="#3a5884" opacity="0.4"/>
+  <!-- white blaze -->
+  <path d="M100 122 Q108 112 116 122 Q112 136 108 148 Q104 136 100 122 Z" fill="#f5f0e8"/>
+  <!-- semi-erect ears -->
+  <path d="M82 130 Q76 106 88 96 Q98 88 106 102 Q105 120 96 132 Z" fill="#5a7aa4"/>
+  <!-- tan on ear -->
+  <path d="M86 126 Q82 108 91 100 Q98 94 104 106 Q102 120 95 128 Z" fill="#c8820a" opacity="0.5"/>
+  <path d="M114 124 Q120 100 132 92 Q142 86 140 106 Q134 120 122 126 Z" fill="#5a7aa4"/>
+  <!-- muzzle -->
+  <path d="M70 150 Q62 160 65 174 Q72 184 88 182 Q103 179 107 162 Q108 144 95 140 Z" fill="#f5f0e8"/>
+  <!-- nose -->
+  <ellipse cx="67" cy="163" rx="8" ry="5" fill="#1a1008"/>
+  <!-- blue merle eyes -->
+  <ellipse cx="92" cy="144" rx="8" ry="7" fill="#2255aa"/>
+  <ellipse cx="116" cy="144" rx="8" ry="7" fill="#2255aa"/>
+  <circle cx="94" cy="142" r="2.5" fill="white" opacity="0.7"/>
+  <circle cx="118" cy="142" r="2.5" fill="white" opacity="0.7"/>
+  <!-- tan dots above eyes -->
+  <ellipse cx="92" cy="134" rx="5" ry="3" fill="#c8820a"/>
+  <ellipse cx="116" cy="134" rx="5" ry="3" fill="#c8820a"/>
+  <!-- legs merle -->
+  <rect x="150" y="255" width="17" height="43" rx="8" fill="#6a8ab4"/>
+  <rect x="170" y="255" width="17" height="43" rx="8" fill="#6a8ab4"/>
+  <rect x="150" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <rect x="170" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <ellipse cx="158" cy="298" rx="11" ry="4" fill="#5a7aa4"/>
+  <ellipse cx="178" cy="298" rx="11" ry="4" fill="#5a7aa4"/>
+  <rect x="242" y="252" width="17" height="46" rx="8" fill="#6a8ab4"/>
+  <rect x="262" y="252" width="17" height="46" rx="8" fill="#6a8ab4"/>
+  <rect x="242" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <rect x="262" y="278" width="17" height="20" rx="8" fill="#f5f0e8"/>
+  <ellipse cx="250" cy="298" rx="11" ry="4" fill="#5a7aa4"/>
+  <ellipse cx="270" cy="298" rx="11" ry="4" fill="#5a7aa4"/>
+</svg>

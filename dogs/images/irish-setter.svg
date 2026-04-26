@@ -1,0 +1,52 @@
+<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg">
+  <title>Ірландський сетер</title>
+  <ellipse cx="200" cy="298" rx="130" ry="14" fill="#8a6a5a" opacity="0.3"/>
+  <!-- tail feathered long -->
+  <path d="M282 198 Q318 172 326 148 Q330 130 320 124" stroke="#8b3a10" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M282 198 Q318 172 326 148 Q330 130 320 124" stroke="#c05020" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- feathers tail -->
+  <path d="M295 180 Q305 170 312 165 Q308 172 308 180 Q302 178 295 180 Z" fill="#c05020" opacity="0.6"/>
+  <path d="M305 165 Q315 158 320 152 Q316 160 315 168 Q310 165 305 165 Z" fill="#c05020" opacity="0.5"/>
+  <!-- body rich mahogany -->
+  <ellipse cx="202" cy="210" rx="90" ry="54" fill="#c05020"/>
+  <!-- lighter underside -->
+  <ellipse cx="188" cy="234" rx="52" ry="30" fill="#e07040"/>
+  <!-- back deep -->
+  <path d="M124 178 Q198 156 285 170 Q290 190 275 205 Q198 186 128 200 Z" fill="#8b3a10"/>
+  <!-- neck graceful -->
+  <path d="M130 198 Q114 175 112 157 Q110 140 126 135 Q144 130 152 143 Q160 156 151 176 Z" fill="#c05020"/>
+  <!-- feathering on neck -->
+  <path d="M112 165 Q104 175 106 185 Q118 182 122 170 Z" fill="#c05020" opacity="0.5"/>
+  <!-- head slim elegant -->
+  <ellipse cx="106" cy="143" rx="40" ry="30" fill="#c05020"/>
+  <!-- darker head top -->
+  <path d="M76 126 Q104 108 138 118 Q141 128 136 135 Q108 118 80 128 Z" fill="#8b3a10"/>
+  <!-- ears long silky -->
+  <path d="M78 130 Q66 105 72 85 Q78 68 92 72 Q102 76 98 95 Q93 115 86 130 Z" fill="#8b3a10"/>
+  <!-- ear feathering -->
+  <path d="M66 110 Q58 118 60 128 Q70 122 72 112 Z" fill="#8b3a10" opacity="0.6"/>
+  <path d="M120 124 Q128 100 124 82 Q118 66 108 70 Q100 75 106 94 Q110 112 116 124 Z" fill="#c05020"/>
+  <!-- muzzle long narrow -->
+  <path d="M68 148 Q60 158 63 172 Q70 182 87 180 Q102 177 106 161 Q108 143 95 138 Z" fill="#e07040"/>
+  <path d="M68 148 Q60 158 63 172 Q70 182 87 180 Q102 177 106 161 Q108 143 95 138 Z" fill="none" stroke="#8b3a10" stroke-width="1"/>
+  <!-- nose -->
+  <ellipse cx="65" cy="162" rx="8" ry="5" fill="#1a0a00"/>
+  <!-- eyes -->
+  <ellipse cx="92" cy="140" rx="7" ry="6" fill="#2a1000"/>
+  <ellipse cx="115" cy="140" rx="7" ry="6" fill="#2a1000"/>
+  <circle cx="94" cy="138" r="2" fill="white" opacity="0.65"/>
+  <circle cx="117" cy="138" r="2" fill="white" opacity="0.65"/>
+  <!-- feathered chest -->
+  <path d="M142 210 Q130 220 128 235 Q140 232 148 220 Z" fill="#c05020" opacity="0.5"/>
+  <!-- legs slim -->
+  <rect x="148" y="255" width="16" height="43" rx="7" fill="#c05020"/>
+  <rect x="167" y="255" width="16" height="43" rx="7" fill="#c05020"/>
+  <!-- feathering legs -->
+  <path d="M144 270 Q136 278 140 290 Q150 284 152 272 Z" fill="#c05020" opacity="0.5"/>
+  <ellipse cx="156" cy="298" rx="10" ry="4" fill="#8b3a10"/>
+  <ellipse cx="175" cy="298" rx="10" ry="4" fill="#8b3a10"/>
+  <rect x="242" y="250" width="16" height="48" rx="7" fill="#c05020"/>
+  <rect x="261" y="250" width="16" height="48" rx="7" fill="#c05020"/>
+  <ellipse cx="250" cy="298" rx="10" ry="4" fill="#8b3a10"/>
+  <ellipse cx="269" cy="298" rx="10" ry="4" fill="#8b3a10"/>
+</svg>
